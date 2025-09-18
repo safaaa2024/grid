@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Navigation */
+
+.navigation{
+    background-color: #333;
+    color: white;
+    padding: 15px 50px;
+    font-size: 20px;
+    position: fixed;
+    width: 100%;
+    height:60px ;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+}
+.navigation img{
+    margin-left: 10px;
+    margin-top: -5px;
+}
+.social{
+    margin-left: auto;
+}
+.social i{
+    display: inline;
+    color: #ffcc00;
+    font-size: 20px;
+}
+.caption .heading{
+    font-size: 25px;
+    font-weight: bold;
+    margin-left: -8px;
+    cursor: pointer;
+  
+}
+.navigation .caption{
+    font-weight: bold;
+    font-style:italic ;
+    align-items: center;
+     gap: 8px;
+     display: flex;
+}
+.navigation .caption i{
+    float: left;
+    font-size: 25px;
+    margin-right: 20px;
+    cursor: pointer;
+    color: #ffcc00;
+}
+.navigation .News{
+    margin-left: 150px;
+}
+.navigation .News i{
+    margin-right: 8px;
+    color: #ffcc00;
+    font-size: 18px;
+    cursor: pointer;
+}
+.navigation ul{
+    list-style: none;
+}
+.navigation a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+.navigation li{
+    display: inline;
+}
+.social .i1:hover{
+  color: green;
+}
+.social .i2:hover{
+  color: blue;
+}
+.social .i3:hover{
+  color: rgb(235, 57, 57);
+}
+.social .i4:hover{
+  color: rgb(235, 57, 57);
+}
+.social .i5:hover{
+  color: red;
+}
+/* ///////////////////////////////////////////////////////////////////////////// */
+.grid{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 250px);
+    gap: 10px;
+    padding: 10px;
+    margin: 53px 0;
+}
+.overlay{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background-color:rgba(0, 0, 0, .3);
+}
+.item{
+    background-color: #ffcc00;
+    background-size: cover;
+}
+.item .text{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    z-index: 2;
+}
+.text h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+    background-color: red;
+    width: 100px;
+    height: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+.item-1{
+    background-image: url(../Image/pexels1.jpg);
+        grid-column: 1/4;
+          grid-row: 1/2;
+}
+.item-2{
+     background-image: url(../Image/shocked.jpg);
+     grid-row: 1/3;
+}
+.item-3{
+    background-image: url(../Image/talking1.jpg);
+      
+}
+.item-4{
+    background-image: url(../Image/pexels4.jpg);
+}
+.item-5{
+    background-image: url(../Image/pexels5.jpg);
+       
+}
+.item-6{
+     background-image: url(../Image/Match-referee.jpg);
+   
+}
+.item-7{
+    background-image: url(../Image/angry.jpg);
+   
+}
+.item-8{
+    background-image: url(../Image/HappyFootballer2.jpg);
+}
+.item-9{
+    background-image: url(../Image/pexels2.jpg);
+}
+.item-10{
+    background-image: url(../Image/TAHIA.jpg);
+    grid-column: 1/3;
+    grid-row: 3/5;
+}
+.item-11{
+    background-image: url(../Image/HappyFootballer3.jpg);
+}
+.item-12{
+    background-image: url(../Image/preperationFottballer.jpg);
+    grid-column: 4/7;
+}
+.item-13{
+    background-image: url(../Image/Team.jpg);
+}
+.item-14{
+    background-image: url(../Image/HappyFootballer.jpg);
+    grid-column:4/6 ;
+}
+.item-15{
+    background-image: url(../Image/happying.jpg);
+}
